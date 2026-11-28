@@ -38,7 +38,9 @@ figures/     todas as figuras do artigo
 data/        split.csv (divisão 70/15/15 usada em todos os experimentos), eda.json, versoes.json
 ```
 
-Link da pasta: LINK_DRIVE
+Link da pasta (acesso público por link): https://drive.google.com/drive/folders/1XA7JRN4PzSfu91YKlJHHtf_CcZysWzhp
+
+A pasta também contém `trashnet_rna_final_executado.ipynb`, cópia do notebook com todas as saídas e figuras da execução usada no artigo.
 
 ## Dependências
 
