@@ -1,0 +1,7 @@
+experimento,f1_macro_val,acuracia_teste,f1_macro_teste,parametros,tamanho_modelo_mb,epocas_executadas,epoca_modelo_salvo,tempo_total_s,tempo_medio_epoca_s,pico_gpu_mb
+mlp_128x96_sem_pesos,0.3152,0.3905,0.307,4727942,54.15,19,9,17.11,0.89,152.8
+mlp_128x96_com_pesos,0.2525,0.3034,0.2562,4727942,54.15,13,3,11.38,0.87,176.8
+cnn_128x96_sem_pesos,0.7061,0.7388,0.7227,94022,1.12,91,81,101.94,1.12,836.0
+cnn_128x96_com_pesos,0.7055,0.7309,0.7149,94022,1.12,100,98,102.0,1.02,389.4
+cnn_256x192_sem_pesos,0.5743,0.6596,0.6082,94022,1.12,91,81,310.77,3.41,2451.9
+cnn_512x384_sem_pesos,0.6,0.6834,0.6328,94022,1.12,100,96,1262.72,12.62,6897.2
