@@ -1,0 +1,10 @@
+{
+  "python": "3.13.16",
+  "tensorflow": "2.21.0",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.6.1",
+  "pillow": "11.3.0",
+  "matplotlib": "3.10.0",
+  "hardware": "Tesla T4"
+}
