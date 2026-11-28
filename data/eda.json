@@ -1,0 +1,53 @@
+{
+  "total": 2527,
+  "por_classe": {
+    "glass": 501,
+    "paper": 594,
+    "cardboard": 403,
+    "plastic": 482,
+    "metal": 410,
+    "trash": 137
+  },
+  "dimensoes": {
+    "512x384": 2527
+  },
+  "modos": {
+    "RGB": 2527
+  },
+  "corrompidos": 0,
+  "imagens_em_grupos_duplicados": 6,
+  "grupos_duplicados": 3,
+  "duplicatas": [
+    [
+      "glass",
+      "glass115.jpg",
+      "70df08c3ce6d55e25df4edbbe45e5fe3"
+    ],
+    [
+      "metal",
+      "metal91.jpg",
+      "70df08c3ce6d55e25df4edbbe45e5fe3"
+    ],
+    [
+      "glass",
+      "glass176.jpg",
+      "a2236bc6f8eae80bf7d6c5f259df8760"
+    ],
+    [
+      "plastic",
+      "plastic152.jpg",
+      "a2236bc6f8eae80bf7d6c5f259df8760"
+    ],
+    [
+      "glass",
+      "glass389.jpg",
+      "e52ec9a8f6089b5780728b148c9f795e"
+    ],
+    [
+      "plastic",
+      "plastic332.jpg",
+      "e52ec9a8f6089b5780728b148c9f795e"
+    ]
+  ],
+  "apos_tratamento": 2524
+}
